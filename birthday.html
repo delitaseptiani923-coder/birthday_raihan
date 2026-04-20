@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<head>
+<meta charset="UTF-8">
+<title>birthday</title>
+
+<style>
+
+body{
+
+margin:0;
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(135deg,#0f0c29,#302b63,#ff9a9e);
+color:white;
+overflow:hidden;
+}
+
+.page{
+display:none;
+height:100vh;
+width:100%;
+text-align:center;
+padding:60px 20px;
+animation:fade 0.8s ease;
+}
+
+.active{display:block;}
+
+@keyframes fade{
+from{opacity:0;transform:translateY(30px);}
+to{opacity:1;transform:translateY(0);}
+}
+
+/* BUTTON */
+button{
+padding:12px 25px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff4d6d;
+font-size:18px;
+cursor:pointer;
+margin-top:20px;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+/* ENVELOPE */
+.envelope{
+font-size:120px;
+cursor:pointer;
+animation:pulse 1.5s infinite;
+}
+
+@keyframes pulse{
+0%{transform:scale(1);}
+50%{transform:scale(1.1);}
+100%{transform:scale(1);}
+}
+
+/* TEXT */
+h1{font-size:45px;}
+p{max-width:700px;margin:auto;font-size:18px;line-height:1.7;}
+
+/* LOVE FALL */
+.heart{
+position:absolute;
+top:-10px;
+color:pink;
+font-size:20px;
+animation:fall 5s linear infinite;
+}
+
+@keyframes fall{
+to{transform:translateY(110vh);opacity:0;}
+}
+
+/* FLOAT HEART CLICK */
+.floatHeart{
+position:absolute;
+font-size:20px;
+color:pink;
+animation:floatUp 1s ease forwards;
+}
+
+@keyframes floatUp{
+to{
+transform:translateY(-100px);
+opacity:0;
+}
+}
+
+/* POPUP STORY */
+.popup{
+display:none;
+position:fixed;
+top:0;left:0;
+width:100%;height:100%;
+background:rgba(0,0,0,0.8);
+justify-content:center;
+align-items:center;
+}
+
+.popup-box{
+background:white;
+color:#ff4d6d;
+padding:25px;
+border-radius:20px;
+max-width:80%;
+text-align:center;
+animation:pop 0.3s ease;
+}
+
+@keyframes pop{
+from{transform:scale(0.7);opacity:0;}
+to{transform:scale(1);opacity:1;}
+}
+
+/* MUSIC BUTTON */
+.musicBtn{
+position:fixed;
+bottom:20px;
+right:20px;
+background:white;
+color:#ff4d6d;
+padding:10px 15px;
+border-radius:50px;
+cursor:pointer;
+}
+
+</style>
+</head>
+<body
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Counter 387 Hari</title>
+<style>
+    body{
+        margin:0;
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        background:linear-gradient(135deg,#0f0f0f,#1a1a2e);
+        font-family:Arial, sans-serif;
+        color:white;
+        text-align:center;
+    }
+
+    .box{
+        padding:40px;
+        border-radius:20px;
+        background:rgba(255,255,255,0.05);
+        box-shadow:0 0 25px rgba(255,255,255,0.1);
+        backdrop-filter: blur(10px);
+    }
+
+    h1{
+        font-size:28px;
+        margin-bottom:10px;
+    }
+
+    .counter{
+        font-size:50px;
+        font-weight:bold;
+        color:#ff4d6d;
+        margin:20px 0;
+    }
+
+    .detail{
+        font-size:18px;
+        opacity:0.8;
+    }
+
+    .love{
+        margin-top:15px;
+        font-size:14px;
+        color:#ffb6c1;
+    }
+</style>
+</head>
+
+<body>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Counter Love</title>
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f0f0f,#000);
+    font-family:Arial;
+    color:white;
+    text-align:center;
+}
+
+.box{
+    padding:30px;
+}
+
+h1{
+    font-size:20px;
+    color:#ff4d6d;
+    margin-bottom:10px;
+}
+
+#counter{
+    font-size:60px;
+    font-weight:bold;
+    color:white;
+}
+
+#detail{
+    margin-top:10px;
+    opacity:0.7;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Counter Love</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:radial-gradient(circle,#111,#000);
+    font-family:Arial;
+    color:white;
+    text-align:center;
+}
+
+h1{
+    font-size:18px;
+    color:#ff4d6d;
+    margin-bottom:10px;
+}
+
+#counter{
+    font-size:65px;
+    font-weight:bold;
+}
+
+#detail{
+    margin-top:10px;
+    font-size:14px;
+    opacity:0.7;
+}
+</style>
+</head>
+
+<body>
+
+<div>
+    <h1>💖 Our Time Together</h1>
+    <div id="counter">0 Hari</div>
+    <div id="detail"></div>
+</div>
+
+<script>
+const startDate = new Date(2025, 2, 31); 
+// CATATAN: bulan di JS dimulai dari 0 (Maret = 2)
+
+function updateCounter(){
+    const now = new Date();
+
+    const diffTime = now.getTime() - startDate.getTime();
+    const days = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+    const hours = Math.floor(diffTime / (1000 * 60 * 60));
+
+    document.getElementById("counter").innerText = days + " Hari";
+    document.getElementById("detail").innerText = hours + " jam berjalan";
+}
+updateCounter();
+</script>
+
+</body>
+</html>
+
+</body>
+</html>
+</script>
+
+</body>
+</html>
+
+<body onclick="firstClick()">
+
+<!-- MUSIC -->
+<audio id="music" loop>
+<source src="audio.mp3" type="audio/mp3">
+</audio>
+
+<div class="musicBtn" onclick="toggleMusic(event)">🎵</div>
+
+<!-- PAGE 1 -->
+<div class="page active" id="p1">
+<div class="envelope" onclick="next()">💌</div>
+<h2>Klik untuk membuka kejutan</h2>
+<p>special for u ❤️</p>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="p2">
+<h1>Happy 25th Birthday 🎂</h1>
+<h2>SAYANGKU</h2>
+<p></p>
+<button onclick="next()">next sayang</button>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="p3">
+<h2>especially for you 💌</h2>
+<p id="typing"></p>
+<button onclick="next()">Love Story</button>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="p4">
+<h2>🌌 Love Story </h2>
+
+<button onclick="showStory(0)">💫 Pertama bertemu</button>
+<button onclick="showStory(1)">💬 Chat pertama</button>
+<button onclick="showStory(2)">😄 Ketawa bareng</button>
+<button onclick="showStory(3)">❤️ Mulai sayang</button>
+<button onclick="showStory(4)">🤝 Jadi kita</button>
+<button onclick="showStory(5)">🥺 Belajar bersama</button>
+<button onclick="showStory(6)">😂 Momen random</button>
+<button onclick="showStory(7)">🎂 Hari ini</button>
+<button onclick="showStory(8)">🌍 Mau tau ga?</button>
+<button onclick="showStory(9)">🫶🏻 sayangg</button>
+<button onclick="next()">memories</button>
+</div>
+
+<!-- PAGE 5 -->
+<div class="page" id="p5">
+<h1>memories with u 📸</h1>
+
+<p>Klik jeuu klo nakk tengok lebih jelas hihi</p>
+
+<img src="foto2.jpeg" width="120" onclick="popImg(this)">
+<img src="foto6.jpeg" width="120" onclick="popImg(this)">
+<img src="foto1.jpeg" width="120" onclick="popImg(this)">
+<img src="foto8.jpeg" width="120" onclick="popImg(this)">
+<img src="foto5.jpeg" width="120" onclick="popImg(this)">
+<img src="foto9.jpeg" width="120" onclick="popImg(this)">
+<img src="foto4.jpeg" width="120" onclick="popImg(this)">
+<img src="foto11.jpeg" width="120" onclick="popImg(this)">
+<img src="foto12.jpeg" width="120" onclick="popImg(this)">
+<img src="foto13.jpeg" width="120" onclick="popImg(this)">
+<img src="foto14.jpeg" width="120" onclick="popImg(this)">
+<img src="foto15.jpeg" width="120" onclick="popImg(this)">
+<img src="foto16.jpeg" width="120" onclick="popImg(this)">
+<img src="foto17.png" width="120" onclick="popImg(this)">
+<button onclick="next()">the end</button>
+</div>
+
+<!-- PAGE 6 -->
+<div class="page" id="p6">
+<h1>
+     LOVEEEE U ❤️</h1>
+<p>
+Aku gatauu masa depan seperti apa,
+tapi aku mau kamu selalu ada di dalamnya.
+</p>
+</div>
+
+<!-- POPUP STORY -->
+<div class="popup" id="popup" onclick="closeStory()">
+<div class="popup-box">
+<p id="storyText"></p>
+</div>
+</div>
+
+<!-- IMAGE POPUP -->
+<div class="popup" id="imgpop" onclick="this.style.display='none'">
+<img id="bigimg" style="max-width:80%;border-radius:15px;">
+</div>
+
+<script>
+
+let page=1;
+
+/* MUSIC FIRST CLICK */
+function firstClick(){
+document.getElementById("music").play();
+}
+
+/* NEXT PAGE */
+function next(){
+document.getElementById("p"+page).classList.remove("active");
+page++;
+document.getElementById("p"+page).classList.add("active");
+if(page==3) typeText();
+}
+
+/* TYPE EFFECT */
+let text=`happy birthday HANNNN upss typo sayang mksdnya wkwk
+
+Di hari ulang tahunmu yang ke 25 ini aku cuma mau kamu tahu satu hal, aku tuh bersyukur tau karena Allah mempertemukan aku sama kamu. Dari sekian banyak orang di dunia ini, aku dipertemukan dengan seseorang yang begitu berarti buat hidup aku. makasihh ya sayang sudaa bertahan sejauh ini. timakacii sudaa melewati banyak hal dalam hidup kamu, bahkan di saat-saat yang mungkin itu ga mudah di jalani oleh orang lain tapi kamu bisa untuk melewati itu semua. Aku tau kamu orang yang kuat, walau kadang kamu menyimpan lelahmu sendiri. Aku mungkin ngga selalu ada di setiap langkah kamu, mungkin juga belum bisa selalu membuat kamu bahagia ataupun nyaman sama aku. Tapi percayalah, setiap doaku selalu ada nama kamu di dalamnya. Aku selalu berdoa supaya Allah menjaga kamu, melindungi hati kamu, menenangkan pikiranmu, melancarkan rezekimu, dan mengabulkan semua harapan baik kamu. Kalau suatu hari dunia terasa terlalu berat buat kamu, ingat yaa sayang kalo kamu ngga sendiri. Ada aku yang selalu ingin berada di samping kamu, mendengarkan cerita kamu, dan menjadi rumah buat kamu begitupun sebaliknya sayang. Sekali lagii selamat ulang tahun sayangkuu. Semoga selalu dipenuhi kebahagiaan, ketenangan, dan cinta. Dan semoga di ulang tahunmu tahun ini dan di tahun-tahun berikutnya… aku masih menjadi orang yang kamu genggam tangannya. 🤍.`;
+
+let i=0;
+function typeText(){
+if(i<text.length){
+document.getElementById("typing").innerHTML+=text.charAt(i);
+i++;
+setTimeout(typeText,40);
+}
+}
+
+/* LOVE STORY */
+let story=[
+"💫 Kita bertemu tanpa rencana dan tanpa ber expect lebih.",
+"💬 Chat jadi kebiasaan,Tanpa terasa kehadiranmu mulai menjadi bagian penting dari hariku.",
+"😄 Tertawa karena hal kecil.",
+"❤️ Aku mulai sayang kamu.",
+"🤝 Di suatu waktu, kita menyadari bahwa hubungan ini bukan lagi sekadar kebetulan.",
+"🥺 Belajar memahami.",
+"😂 yang tiap kali tlfn malem pastii aja kamu nakutin aku, dan kamu tau sendiri aku ga suka ketika kamu cosplay jadi cowo yg softspoken tapi masii dilakuin buat isengin aku huftt. ",
+"🎂 Hari ini kamu 25 tahun.",
+"🌍 seorang delita yg amatiran ini coba ngoding dengan mengandalkan tutor yt wkwk dan ai, for the first time bgt taooo demi kamuu ini mah. ANJAYYY wkwk",
+"🫶🏻 LOVEEEEEEEE UUUUUUUUUUU",
+
+];
+
+function showStory(x){
+document.getElementById("popup").style.display="flex";
+document.getElementById("storyText").innerText=story[x];
+}
+
+function closeStory(){
+document.getElementById("popup").style.display="none";
+}
+
+/* IMAGE */
+function popImg(img){
+document.getElementById("imgpop").style.display="flex";
+document.getElementById("bigimg").src=img.src;
+}
+
+/* FLOAT HEARTS */
+setInterval(()=>{
+let h=document.createElement("div");
+h.classList.add("heart");
+h.innerHTML="❤️";
+h.style.left=Math.random()*100+"vw";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),5000);
+},300);
+
+function toggleMusic(e){
+e.stopPropagation();
+let m=document.getElementById("music");
+if(m.paused) m.play();
+else m.pause();
+}
+
+</script>
+
+</body>
+</html>
